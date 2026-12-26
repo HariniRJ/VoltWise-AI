@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian-bg: #0B1018;
+  --color-obsidian-panel: #182330;
+  --color-obsidian-secondary: #214052;
+  --color-teal-primary: #16C6B1;
+  --color-teal-secondary: #A4F3E8;
+  --color-text-main: #F1F5F9;
+  --color-text-muted: #94A3B8;
+
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #0B1018;
+    color: #F1F5F9;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Subtle custom scrollbars for Obsidian Teal theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B1018;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #214052;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #16C6B1;
+}
+
+/* Reusable card & accent helpers */
+.vw-card {
+  background-color: #182330;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 0.75rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.vw-card:hover {
+  border-color: rgba(22, 198, 177, 0.35);
+}
+
+.vw-card-glow {
+  box-shadow: 0 0 24px -8px rgba(22, 198, 177, 0.22);
+}
+
+@theme {
+  --color-obsidian-bg: #0B1018;
+  --color-obsidian-panel: #182330;
+  --color-obsidian-secondary: #214052;
+  --color-teal-primary: #16C6B1;
+  --color-teal-secondary: #A4F3E8;
+  --color-text-main: #F1F5F9;
+  --color-text-muted: #94A3B8;
+
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #0B1018;
+    color: #F1F5F9;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Subtle custom scrollbars for Obsidian Teal theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B1018;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #214052;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #16C6B1;
+}
+
+/* Reusable card & accent helpers */
+.vw-card {
+  background-color: #182330;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 0.75rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.vw-card:hover {
+  border-color: rgba(22, 198, 177, 0.35);
+}
+
+.vw-card-glow {
+  box-shadow: 0 0 24px -8px rgba(22, 198, 177, 0.22);
+}
